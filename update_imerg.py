@@ -71,16 +71,16 @@ class ArchiveParser(HTMLParser):
 def discover_files():
     now = datetime.now(timezone.utc)
 
-months = []
+    months = []
 
-for offset in range(4):
-    month_index = now.year * 12 + now.month - 1 - offset
-    year = month_index // 12
-    month_number = month_index % 12 + 1
+    for offset in range(4):
+        month_index = now.year * 12 + now.month - 1 - offset
+        year = month_index // 12
+        month_number = month_index % 12 + 1
 
-    months.append(
-        f"{year:04d}{month_number:02d}"
-    )
+        months.append(
+            f"{year:04d}{month_number:02d}"
+        )
 
     discovered = {}
 
@@ -136,7 +136,7 @@ for offset in range(4):
 
     print("Discovered files:", len(ordered))
 
-    # Find the newest complete sequence of 48 intervals.
+    # Find the newest complete sequence of 48 half-hour intervals.
     selected = None
 
     for end_index in range(
@@ -239,6 +239,7 @@ def download_files(selected):
 # ============================================================
 # LOAD AND REPAIR MALAYSIA DISTRICT BOUNDARIES
 # ============================================================
+
 def extract_polygons(geometry):
     if geometry is None or geometry.is_empty:
         return []
@@ -253,13 +254,16 @@ def extract_polygons(geometry):
         polygons = []
 
         for part in geometry.geoms:
-            polygons.extend(extract_polygons(part))
+            polygons.extend(
+                extract_polygons(part)
+            )
 
         return polygons
 
     return []
 
-    def repair_district_geometry(geometry):
+
+def repair_district_geometry(geometry):
     if geometry is None or geometry.is_empty:
         return None
 
@@ -273,8 +277,9 @@ def extract_polygons(geometry):
         return polygons[0]
 
     return MultiPolygon(polygons)
-    
-    def load_districts():
+
+
+def load_districts():
     print("Loading DOSM district boundaries...")
 
     response = requests.get(
