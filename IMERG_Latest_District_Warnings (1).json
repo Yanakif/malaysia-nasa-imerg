@@ -5,672 +5,325 @@
   "unit": "mm",
   "period_hours": 24,
   "interval_minutes": 30,
-  "timestamp_start_utc": "2026-12-01T00:30:00+00:00",
-  "timestamp_end_utc": "2026-12-02T00:30:00+00:00",
-  "generated_at_utc": "2026-12-09T23:08:38.163536+00:00",
+  "timestamp_start_utc": "2026-12-09T02:00:00+00:00",
+  "timestamp_end_utc": "2026-12-10T02:00:00+00:00",
+  "generated_at_utc": "2026-12-10T06:24:50.247404+00:00",
   "total_districts": 160,
   "complete_districts": 160,
+  "product_version_metadata": "07B",
+  "algorithm_version": "3IMERGHH_7.0",
+  "archive_filename_version": "V07C",
+  "version_verification": "PENDING_NASA_PPS_CONFIRMATION",
   "districts": [
     {
-      "state": "Johor",
-      "district": "Batu Pahat",
-      "rainfall_24h_mm": 8.247,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Johor Bahru",
-      "rainfall_24h_mm": 9.923,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Kluang",
-      "rainfall_24h_mm": 5.397,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Kota Tinggi",
-      "rainfall_24h_mm": 3.027,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Kulai",
-      "rainfall_24h_mm": 11.814,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Mersing",
-      "rainfall_24h_mm": 2.282,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Muar",
-      "rainfall_24h_mm": 6.66,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Pontian",
-      "rainfall_24h_mm": 13.207,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Segamat",
-      "rainfall_24h_mm": 2.379,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Johor",
-      "district": "Tangkak",
-      "rainfall_24h_mm": 3.699,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kedah",
-      "district": "Baling",
-      "rainfall_24h_mm": 6.881,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kedah",
-      "district": "Bandar Baharu",
-      "rainfall_24h_mm": 22.248,
+      "state": "johor",
+      "district": "batu pahat",
+      "rainfall_24h_mm": 28.849,
       "warning_level": "BLUE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Kedah",
-      "district": "Kota Setar",
-      "rainfall_24h_mm": 5.548,
+      "state": "johor",
+      "district": "johor bahru",
+      "rainfall_24h_mm": 7.555,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Kedah",
-      "district": "Kuala Muda",
-      "rainfall_24h_mm": 10.964,
+      "state": "johor",
+      "district": "kluang",
+      "rainfall_24h_mm": 16.415,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Kedah",
-      "district": "Kubang Pasu",
-      "rainfall_24h_mm": 2.47,
+      "state": "johor",
+      "district": "kota tinggi",
+      "rainfall_24h_mm": 3.173,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Kedah",
-      "district": "Kulim",
-      "rainfall_24h_mm": 15.61,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kedah",
-      "district": "Langkawi",
-      "rainfall_24h_mm": 1.552,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kedah",
-      "district": "Padang Terap",
-      "rainfall_24h_mm": 2.02,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kedah",
-      "district": "Pendang",
-      "rainfall_24h_mm": 7.205,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kedah",
-      "district": "Pokok Sena",
-      "rainfall_24h_mm": 4.385,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kedah",
-      "district": "Sik",
-      "rainfall_24h_mm": 4.094,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kedah",
-      "district": "Yan",
-      "rainfall_24h_mm": 13.653,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kelantan",
-      "district": "Bachok",
-      "rainfall_24h_mm": 8.234,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kelantan",
-      "district": "Gua Musang",
-      "rainfall_24h_mm": 10.676,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kelantan",
-      "district": "Jeli",
-      "rainfall_24h_mm": 11.834,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kelantan",
-      "district": "Kecil Lojing",
-      "rainfall_24h_mm": 29.403,
+      "state": "johor",
+      "district": "kulai",
+      "rainfall_24h_mm": 24.385,
       "warning_level": "BLUE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Kelantan",
-      "district": "Kota Bharu",
-      "rainfall_24h_mm": 4.601,
+      "state": "johor",
+      "district": "mersing",
+      "rainfall_24h_mm": 3.596,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Kelantan",
-      "district": "Kuala Krai",
-      "rainfall_24h_mm": 7.866,
+      "state": "johor",
+      "district": "muar",
+      "rainfall_24h_mm": 13.155,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Kelantan",
-      "district": "Machang",
-      "rainfall_24h_mm": 3.307,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kelantan",
-      "district": "Pasir Mas",
-      "rainfall_24h_mm": 2.643,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kelantan",
-      "district": "Pasir Puteh",
-      "rainfall_24h_mm": 5.271,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kelantan",
-      "district": "Tanah Merah",
-      "rainfall_24h_mm": 3.709,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Kelantan",
-      "district": "Tumpat",
-      "rainfall_24h_mm": 3.086,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Melaka",
-      "district": "Alor Gajah",
-      "rainfall_24h_mm": 23.27,
+      "state": "johor",
+      "district": "pontian",
+      "rainfall_24h_mm": 41.859,
       "warning_level": "BLUE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Melaka",
-      "district": "Jasin",
-      "rainfall_24h_mm": 6.803,
+      "state": "johor",
+      "district": "segamat",
+      "rainfall_24h_mm": 4.084,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Melaka",
-      "district": "Melaka Tengah",
-      "rainfall_24h_mm": 7.713,
+      "state": "johor",
+      "district": "tangkak",
+      "rainfall_24h_mm": 6.931,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Negeri Sembilan",
-      "district": "Jelebu",
-      "rainfall_24h_mm": 9.729,
+      "state": "kedah",
+      "district": "baling",
+      "rainfall_24h_mm": 7.166,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Negeri Sembilan",
-      "district": "Jempol",
-      "rainfall_24h_mm": 3.234,
+      "state": "kedah",
+      "district": "bandar baharu",
+      "rainfall_24h_mm": 13.435,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Negeri Sembilan",
-      "district": "Kuala Pilah",
-      "rainfall_24h_mm": 16.78,
+      "state": "kedah",
+      "district": "kota setar",
+      "rainfall_24h_mm": 1.477,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Negeri Sembilan",
-      "district": "Port Dickson",
-      "rainfall_24h_mm": 23.205,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Negeri Sembilan",
-      "district": "Rembau",
-      "rainfall_24h_mm": 44.167,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Negeri Sembilan",
-      "district": "Seremban",
-      "rainfall_24h_mm": 14.024,
+      "state": "kedah",
+      "district": "kuala muda",
+      "rainfall_24h_mm": 3.695,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Negeri Sembilan",
-      "district": "Tampin",
-      "rainfall_24h_mm": 7.197,
+      "state": "kedah",
+      "district": "kubang pasu",
+      "rainfall_24h_mm": 5.914,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pahang",
-      "district": "Bentong",
-      "rainfall_24h_mm": 13.744,
+      "state": "kedah",
+      "district": "kulim",
+      "rainfall_24h_mm": 13.317,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pahang",
-      "district": "Bera",
-      "rainfall_24h_mm": 2.473,
+      "state": "kedah",
+      "district": "langkawi",
+      "rainfall_24h_mm": 1.5,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pahang",
-      "district": "Cameron Highlands",
-      "rainfall_24h_mm": 27.06,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Pahang",
-      "district": "Jerantut",
-      "rainfall_24h_mm": 9.067,
+      "state": "kedah",
+      "district": "padang terap",
+      "rainfall_24h_mm": 2.076,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pahang",
-      "district": "Kuantan",
-      "rainfall_24h_mm": 2.729,
+      "state": "kedah",
+      "district": "pendang",
+      "rainfall_24h_mm": 1.11,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pahang",
-      "district": "Lipis",
-      "rainfall_24h_mm": 31.308,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Pahang",
-      "district": "Maran",
-      "rainfall_24h_mm": 3.606,
+      "state": "kedah",
+      "district": "pokok sena",
+      "rainfall_24h_mm": 1.726,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pahang",
-      "district": "Pekan",
-      "rainfall_24h_mm": 1.446,
+      "state": "kedah",
+      "district": "sik",
+      "rainfall_24h_mm": 0.904,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pahang",
-      "district": "Raub",
-      "rainfall_24h_mm": 21.439,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Pahang",
-      "district": "Rompin",
-      "rainfall_24h_mm": 2.289,
+      "state": "kedah",
+      "district": "yan",
+      "rainfall_24h_mm": 2.191,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pahang",
-      "district": "Temerloh",
-      "rainfall_24h_mm": 7.456,
+      "state": "kelantan",
+      "district": "bachok",
+      "rainfall_24h_mm": 0.044,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Perak",
-      "district": "Bagan Datuk",
-      "rainfall_24h_mm": 16.288,
+      "state": "kelantan",
+      "district": "gua musang",
+      "rainfall_24h_mm": 3.745,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Perak",
-      "district": "Batang Padang",
-      "rainfall_24h_mm": 16.503,
+      "state": "kelantan",
+      "district": "jeli",
+      "rainfall_24h_mm": 1.059,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Perak",
-      "district": "Hilir Perak",
-      "rainfall_24h_mm": 16.049,
+      "state": "kelantan",
+      "district": "kecil lojing",
+      "rainfall_24h_mm": 6.999,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Perak",
-      "district": "Hulu Perak",
-      "rainfall_24h_mm": 10.178,
+      "state": "kelantan",
+      "district": "kota bharu",
+      "rainfall_24h_mm": 0.351,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Perak",
-      "district": "Kampar",
-      "rainfall_24h_mm": 25.27,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Perak",
-      "district": "Kerian",
-      "rainfall_24h_mm": 23.579,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Perak",
-      "district": "Kinta",
-      "rainfall_24h_mm": 28.988,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Perak",
-      "district": "Kuala Kangsar",
-      "rainfall_24h_mm": 31.528,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Perak",
-      "district": "Larut Dan Matang",
-      "rainfall_24h_mm": 36.387,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Perak",
-      "district": "Manjung",
-      "rainfall_24h_mm": 15.494,
+      "state": "kelantan",
+      "district": "kuala krai",
+      "rainfall_24h_mm": 1.838,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Perak",
-      "district": "Muallim",
-      "rainfall_24h_mm": 17.862,
+      "state": "kelantan",
+      "district": "machang",
+      "rainfall_24h_mm": 0.879,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Perak",
-      "district": "Perak Tengah",
-      "rainfall_24h_mm": 15.341,
+      "state": "kelantan",
+      "district": "pasir mas",
+      "rainfall_24h_mm": 1.506,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Perak",
-      "district": "Selama",
-      "rainfall_24h_mm": 31.712,
-      "warning_level": "BLUE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Perlis",
-      "district": "Perlis",
-      "rainfall_24h_mm": 1.199,
+      "state": "kelantan",
+      "district": "pasir puteh",
+      "rainfall_24h_mm": 1.52,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pulau Pinang",
-      "district": "Barat Daya",
-      "rainfall_24h_mm": 1.633,
+      "state": "kelantan",
+      "district": "tanah merah",
+      "rainfall_24h_mm": 0.528,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pulau Pinang",
-      "district": "Seberang Perai Selatan",
-      "rainfall_24h_mm": 11.298,
+      "state": "kelantan",
+      "district": "tumpat",
+      "rainfall_24h_mm": 0.345,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pulau Pinang",
-      "district": "Seberang Perai Tengah",
-      "rainfall_24h_mm": 6.261,
+      "state": "melaka",
+      "district": "alor gajah",
+      "rainfall_24h_mm": 6.625,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Pulau Pinang",
-      "district": "Seberang Perai Utara",
-      "rainfall_24h_mm": 4.284,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Pulau Pinang",
-      "district": "Timur Laut",
-      "rainfall_24h_mm": 2.047,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sabah",
-      "district": "Beaufort",
+      "state": "melaka",
+      "district": "jasin",
       "rainfall_24h_mm": 10.506,
       "warning_level": "WHITE",
       "warning_active": false,
@@ -678,782 +331,1129 @@
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Beluran",
-      "rainfall_24h_mm": 16.707,
+      "state": "melaka",
+      "district": "melaka tengah",
+      "rainfall_24h_mm": 9.577,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Kalabakan",
-      "rainfall_24h_mm": 13.733,
+      "state": "negeri sembilan",
+      "district": "jelebu",
+      "rainfall_24h_mm": 6.751,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Keningau",
-      "rainfall_24h_mm": 4.021,
+      "state": "negeri sembilan",
+      "district": "jempol",
+      "rainfall_24h_mm": 3.279,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Kinabatangan",
-      "rainfall_24h_mm": 13.474,
+      "state": "negeri sembilan",
+      "district": "kuala pilah",
+      "rainfall_24h_mm": 7.744,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Kota Belud",
-      "rainfall_24h_mm": 4.718,
+      "state": "negeri sembilan",
+      "district": "port dickson",
+      "rainfall_24h_mm": 9.126,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Kota Kinabalu",
-      "rainfall_24h_mm": 6.824,
+      "state": "negeri sembilan",
+      "district": "rembau",
+      "rainfall_24h_mm": 8.335,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Kota Marudu",
-      "rainfall_24h_mm": 9.19,
+      "state": "negeri sembilan",
+      "district": "seremban",
+      "rainfall_24h_mm": 15.635,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Kuala Penyu",
-      "rainfall_24h_mm": 3.205,
+      "state": "negeri sembilan",
+      "district": "tampin",
+      "rainfall_24h_mm": 8.369,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Kudat",
-      "rainfall_24h_mm": 4.522,
+      "state": "pahang",
+      "district": "bentong",
+      "rainfall_24h_mm": 4.012,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Kunak",
-      "rainfall_24h_mm": 4.346,
+      "state": "pahang",
+      "district": "bera",
+      "rainfall_24h_mm": 6.723,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Lahad Datu",
-      "rainfall_24h_mm": 6.038,
+      "state": "pahang",
+      "district": "cameron highlands",
+      "rainfall_24h_mm": 12.897,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Nabawan",
-      "rainfall_24h_mm": 8.873,
+      "state": "pahang",
+      "district": "jerantut",
+      "rainfall_24h_mm": 3.397,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Papar",
-      "rainfall_24h_mm": 11.463,
+      "state": "pahang",
+      "district": "kuantan",
+      "rainfall_24h_mm": 2.555,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Penampang",
-      "rainfall_24h_mm": 9.469,
+      "state": "pahang",
+      "district": "lipis",
+      "rainfall_24h_mm": 7.283,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Pitas",
-      "rainfall_24h_mm": 9.976,
+      "state": "pahang",
+      "district": "maran",
+      "rainfall_24h_mm": 6.428,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Putatan",
-      "rainfall_24h_mm": 9.277,
+      "state": "pahang",
+      "district": "pekan",
+      "rainfall_24h_mm": 7.132,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Ranau",
-      "rainfall_24h_mm": 6.309,
+      "state": "pahang",
+      "district": "raub",
+      "rainfall_24h_mm": 5.149,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Sandakan",
-      "rainfall_24h_mm": 14.044,
+      "state": "pahang",
+      "district": "rompin",
+      "rainfall_24h_mm": 6.602,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Semporna",
-      "rainfall_24h_mm": 1.935,
+      "state": "pahang",
+      "district": "temerloh",
+      "rainfall_24h_mm": 2.379,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sabah",
-      "district": "Sipitang",
-      "rainfall_24h_mm": 11.388,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sabah",
-      "district": "Tambunan",
-      "rainfall_24h_mm": 5.029,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sabah",
-      "district": "Tawau",
-      "rainfall_24h_mm": 8.07,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sabah",
-      "district": "Telupid",
-      "rainfall_24h_mm": 13.364,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sabah",
-      "district": "Tenom",
-      "rainfall_24h_mm": 5.464,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sabah",
-      "district": "Tongod",
-      "rainfall_24h_mm": 7.919,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sabah",
-      "district": "Tuaran",
-      "rainfall_24h_mm": 4.42,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Asajaya",
-      "rainfall_24h_mm": 4.699,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Bau",
-      "rainfall_24h_mm": 11.952,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Belaga",
-      "rainfall_24h_mm": 6.298,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Beluru",
-      "rainfall_24h_mm": 8.395,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Betong",
-      "rainfall_24h_mm": 0.176,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Bintulu",
-      "rainfall_24h_mm": 1.139,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Bukit Mabong",
-      "rainfall_24h_mm": 6.636,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Dalat",
-      "rainfall_24h_mm": 2.438,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Daro",
-      "rainfall_24h_mm": 5.786,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Julau",
-      "rainfall_24h_mm": 0.513,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Kabong",
-      "rainfall_24h_mm": 8.989,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Kanowit",
-      "rainfall_24h_mm": 2.537,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Kapit",
-      "rainfall_24h_mm": 2.536,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Kuching",
-      "rainfall_24h_mm": 13.3,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Lawas",
-      "rainfall_24h_mm": 27.531,
+      "state": "perak",
+      "district": "bagan datuk",
+      "rainfall_24h_mm": 28.677,
       "warning_level": "BLUE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sarawak",
-      "district": "Limbang",
-      "rainfall_24h_mm": 15.064,
+      "state": "perak",
+      "district": "batang padang",
+      "rainfall_24h_mm": 15.4,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Sarawak",
-      "district": "Lubok Antu",
-      "rainfall_24h_mm": 0.564,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Lundu",
-      "rainfall_24h_mm": 16.091,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Maradong",
-      "rainfall_24h_mm": 1.242,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Marudi",
-      "rainfall_24h_mm": 12.045,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Matu",
-      "rainfall_24h_mm": 3.391,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Miri",
-      "rainfall_24h_mm": 4.524,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Mukah",
-      "rainfall_24h_mm": 1.231,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Pakan",
-      "rainfall_24h_mm": 0.41,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Pusa",
-      "rainfall_24h_mm": 3.326,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Samarahan",
-      "rainfall_24h_mm": 7.486,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Saratok",
-      "rainfall_24h_mm": 2.989,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Sarikei",
-      "rainfall_24h_mm": 1.013,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Sebauh",
-      "rainfall_24h_mm": 3.858,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Selangau",
-      "rainfall_24h_mm": 1.163,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Serian",
-      "rainfall_24h_mm": 4.494,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Sibu",
-      "rainfall_24h_mm": 0.682,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Simunjan",
-      "rainfall_24h_mm": 4.761,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Song",
-      "rainfall_24h_mm": 3.118,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Sri Aman",
-      "rainfall_24h_mm": 2.135,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Subis",
-      "rainfall_24h_mm": 2.475,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Tanjung Manis",
-      "rainfall_24h_mm": 1.769,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Tatau",
-      "rainfall_24h_mm": 1.158,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Tebedu",
-      "rainfall_24h_mm": 3.972,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Sarawak",
-      "district": "Telang Usan",
-      "rainfall_24h_mm": 12.445,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Selangor",
-      "district": "Gombak",
-      "rainfall_24h_mm": 17.633,
-      "warning_level": "WHITE",
-      "warning_active": false,
-      "data_source": "NASA_IMERG",
-      "coverage": 1.0
-    },
-    {
-      "state": "Selangor",
-      "district": "Klang",
-      "rainfall_24h_mm": 21.411,
+      "state": "perak",
+      "district": "hilir perak",
+      "rainfall_24h_mm": 30.945,
       "warning_level": "BLUE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Selangor",
-      "district": "Kuala Langat",
-      "rainfall_24h_mm": 15.379,
+      "state": "perak",
+      "district": "hulu perak",
+      "rainfall_24h_mm": 4.097,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Selangor",
-      "district": "Kuala Selangor",
-      "rainfall_24h_mm": 20.17,
+      "state": "perak",
+      "district": "kampar",
+      "rainfall_24h_mm": 17.738,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "perak",
+      "district": "kerian",
+      "rainfall_24h_mm": 10.706,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "perak",
+      "district": "kinta",
+      "rainfall_24h_mm": 14.959,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "perak",
+      "district": "kuala kangsar",
+      "rainfall_24h_mm": 10.034,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "perak",
+      "district": "larut dan matang",
+      "rainfall_24h_mm": 25.319,
       "warning_level": "BLUE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Selangor",
-      "district": "Petaling",
-      "rainfall_24h_mm": 32.54,
+      "state": "perak",
+      "district": "manjung",
+      "rainfall_24h_mm": 28.631,
       "warning_level": "BLUE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Selangor",
-      "district": "Sabak Bernam",
-      "rainfall_24h_mm": 16.977,
+      "state": "perak",
+      "district": "muallim",
+      "rainfall_24h_mm": 15.315,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Selangor",
-      "district": "Sepang",
-      "rainfall_24h_mm": 10.559,
+      "state": "perak",
+      "district": "perak tengah",
+      "rainfall_24h_mm": 34.48,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "perak",
+      "district": "selama",
+      "rainfall_24h_mm": 12.96,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Selangor",
-      "district": "Ulu Langat",
-      "rainfall_24h_mm": 12.842,
+      "state": "perlis",
+      "district": "perlis",
+      "rainfall_24h_mm": 4.656,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Selangor",
-      "district": "Ulu Selangor",
-      "rainfall_24h_mm": 17.081,
+      "state": "pulau pinang",
+      "district": "barat daya",
+      "rainfall_24h_mm": 2.266,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Terengganu",
-      "district": "Besut",
-      "rainfall_24h_mm": 6.581,
+      "state": "pulau pinang",
+      "district": "seberang perai selatan",
+      "rainfall_24h_mm": 6.983,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Terengganu",
-      "district": "Dungun",
-      "rainfall_24h_mm": 5.594,
+      "state": "pulau pinang",
+      "district": "seberang perai tengah",
+      "rainfall_24h_mm": 4.705,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Terengganu",
-      "district": "Hulu Terengganu",
-      "rainfall_24h_mm": 3.505,
+      "state": "pulau pinang",
+      "district": "seberang perai utara",
+      "rainfall_24h_mm": 2.902,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Terengganu",
-      "district": "Kemaman",
-      "rainfall_24h_mm": 4.579,
+      "state": "pulau pinang",
+      "district": "timur laut",
+      "rainfall_24h_mm": 0.87,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Terengganu",
-      "district": "Kuala Nerus",
-      "rainfall_24h_mm": 3.285,
+      "state": "sabah",
+      "district": "beaufort",
+      "rainfall_24h_mm": 16.481,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Terengganu",
-      "district": "Kuala Terengganu",
-      "rainfall_24h_mm": 1.622,
+      "state": "sabah",
+      "district": "beluran",
+      "rainfall_24h_mm": 6.484,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Terengganu",
-      "district": "Marang",
-      "rainfall_24h_mm": 4.03,
+      "state": "sabah",
+      "district": "kalabakan",
+      "rainfall_24h_mm": 3.184,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "Terengganu",
-      "district": "Setiu",
-      "rainfall_24h_mm": 4.497,
+      "state": "sabah",
+      "district": "keningau",
+      "rainfall_24h_mm": 0.672,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "W.P. Kuala Lumpur",
-      "district": "W.P. Kuala Lumpur",
-      "rainfall_24h_mm": 18.449,
+      "state": "sabah",
+      "district": "kinabatangan",
+      "rainfall_24h_mm": 1.228,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "W.P. Labuan",
-      "district": "W.P. Labuan",
-      "rainfall_24h_mm": 3.536,
+      "state": "sabah",
+      "district": "kota belud",
+      "rainfall_24h_mm": 0.224,
       "warning_level": "WHITE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     },
     {
-      "state": "W.P. Putrajaya",
-      "district": "W.P. Putrajaya",
-      "rainfall_24h_mm": 14.029,
+      "state": "sabah",
+      "district": "kota kinabalu",
+      "rainfall_24h_mm": 2.286,
       "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "kota marudu",
+      "rainfall_24h_mm": 2.402,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "kuala penyu",
+      "rainfall_24h_mm": 10.537,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "kudat",
+      "rainfall_24h_mm": 6.438,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "kunak",
+      "rainfall_24h_mm": 1.136,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "lahad datu",
+      "rainfall_24h_mm": 3.112,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "nabawan",
+      "rainfall_24h_mm": 4.38,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "papar",
+      "rainfall_24h_mm": 2.658,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "penampang",
+      "rainfall_24h_mm": 2.653,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "pitas",
+      "rainfall_24h_mm": 14.259,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "putatan",
+      "rainfall_24h_mm": 2.806,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "ranau",
+      "rainfall_24h_mm": 0.643,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "sandakan",
+      "rainfall_24h_mm": 1.48,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "semporna",
+      "rainfall_24h_mm": 0.0,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "sipitang",
+      "rainfall_24h_mm": 10.378,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "tambunan",
+      "rainfall_24h_mm": 0.241,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "tawau",
+      "rainfall_24h_mm": 0.003,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "telupid",
+      "rainfall_24h_mm": 2.472,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "tenom",
+      "rainfall_24h_mm": 4.093,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "tongod",
+      "rainfall_24h_mm": 1.476,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sabah",
+      "district": "tuaran",
+      "rainfall_24h_mm": 0.389,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "asajaya",
+      "rainfall_24h_mm": 7.963,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "bau",
+      "rainfall_24h_mm": 7.879,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "belaga",
+      "rainfall_24h_mm": 17.487,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "beluru",
+      "rainfall_24h_mm": 7.371,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "betong",
+      "rainfall_24h_mm": 2.014,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "bintulu",
+      "rainfall_24h_mm": 7.932,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "bukit mabong",
+      "rainfall_24h_mm": 19.593,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "dalat",
+      "rainfall_24h_mm": 34.857,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "daro",
+      "rainfall_24h_mm": 37.901,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "julau",
+      "rainfall_24h_mm": 2.251,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "kabong",
+      "rainfall_24h_mm": 2.083,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "kanowit",
+      "rainfall_24h_mm": 3.956,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "kapit",
+      "rainfall_24h_mm": 6.995,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "kuching",
+      "rainfall_24h_mm": 7.429,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "lawas",
+      "rainfall_24h_mm": 18.744,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "limbang",
+      "rainfall_24h_mm": 8.672,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "lubok antu",
+      "rainfall_24h_mm": 8.402,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "lundu",
+      "rainfall_24h_mm": 7.748,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "maradong",
+      "rainfall_24h_mm": 13.719,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "marudi",
+      "rainfall_24h_mm": 15.304,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "matu",
+      "rainfall_24h_mm": 67.959,
+      "warning_level": "YELLOW",
+      "warning_active": true,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "miri",
+      "rainfall_24h_mm": 11.591,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "mukah",
+      "rainfall_24h_mm": 14.311,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "pakan",
+      "rainfall_24h_mm": 2.381,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "pusa",
+      "rainfall_24h_mm": 5.868,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "samarahan",
+      "rainfall_24h_mm": 9.063,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "saratok",
+      "rainfall_24h_mm": 2.09,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "sarikei",
+      "rainfall_24h_mm": 7.053,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "sebauh",
+      "rainfall_24h_mm": 8.309,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "selangau",
+      "rainfall_24h_mm": 9.069,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "serian",
+      "rainfall_24h_mm": 6.821,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "sibu",
+      "rainfall_24h_mm": 29.553,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "simunjan",
+      "rainfall_24h_mm": 10.717,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "song",
+      "rainfall_24h_mm": 3.218,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "sri aman",
+      "rainfall_24h_mm": 14.595,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "subis",
+      "rainfall_24h_mm": 17.928,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "tanjung manis",
+      "rainfall_24h_mm": 19.849,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "tatau",
+      "rainfall_24h_mm": 14.325,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "tebedu",
+      "rainfall_24h_mm": 7.644,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "sarawak",
+      "district": "telang usan",
+      "rainfall_24h_mm": 22.1,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "gombak",
+      "rainfall_24h_mm": 20.815,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "klang",
+      "rainfall_24h_mm": 44.072,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "kuala langat",
+      "rainfall_24h_mm": 29.838,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "kuala selangor",
+      "rainfall_24h_mm": 39.028,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "petaling",
+      "rainfall_24h_mm": 32.263,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "sabak bernam",
+      "rainfall_24h_mm": 33.45,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "sepang",
+      "rainfall_24h_mm": 19.772,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "ulu langat",
+      "rainfall_24h_mm": 13.043,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "selangor",
+      "district": "ulu selangor",
+      "rainfall_24h_mm": 17.294,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "terengganu",
+      "district": "besut",
+      "rainfall_24h_mm": 4.748,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "terengganu",
+      "district": "dungun",
+      "rainfall_24h_mm": 3.507,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "terengganu",
+      "district": "hulu terengganu",
+      "rainfall_24h_mm": 4.6,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "terengganu",
+      "district": "kemaman",
+      "rainfall_24h_mm": 2.147,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "terengganu",
+      "district": "kuala nerus",
+      "rainfall_24h_mm": 3.642,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "terengganu",
+      "district": "kuala terengganu",
+      "rainfall_24h_mm": 1.424,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "terengganu",
+      "district": "marang",
+      "rainfall_24h_mm": 1.511,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "terengganu",
+      "district": "setiu",
+      "rainfall_24h_mm": 7.904,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "w.p. kuala lumpur",
+      "district": "w.p. kuala lumpur",
+      "rainfall_24h_mm": 21.771,
+      "warning_level": "BLUE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "w.p. labuan",
+      "district": "w.p. labuan",
+      "rainfall_24h_mm": 11.405,
+      "warning_level": "WHITE",
+      "warning_active": false,
+      "data_source": "NASA_IMERG",
+      "coverage": 1.0
+    },
+    {
+      "state": "w.p. putrajaya",
+      "district": "w.p. putrajaya",
+      "rainfall_24h_mm": 25.823,
+      "warning_level": "BLUE",
       "warning_active": false,
       "data_source": "NASA_IMERG",
       "coverage": 1.0
     }
-  ],
-  "product_version_metadata": "07B",
-  "algorithm_version": "3IMERGHH_7.0",
-  "archive_filename_version": "V07C",
-  "version_verification": "PENDING_NASA_PPS_CONFIRMATION"
+  ]
 }
