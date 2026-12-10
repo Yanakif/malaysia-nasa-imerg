@@ -283,7 +283,7 @@ def load_districts():
     )
     response.raise_for_status()
 
-    district_data = response.json()
+district_data = response.json()
 
     districts = gpd.GeoDataFrame.from_features(
         district_data["features"],
@@ -294,9 +294,9 @@ def load_districts():
         ["state", "district", "geometry"]
     ].copy()
 
-districts["geometry"] = districts.geometry.apply(
-    repair_district_geometry
-)
+    districts["geometry"] = districts.geometry.apply(
+        repair_district_geometry
+    )
 
     districts = districts[
         districts.geometry.notna() &
