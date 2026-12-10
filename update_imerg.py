@@ -259,7 +259,7 @@ def extract_polygons(geometry):
 
     return []
 
-def repair_district_geometry(geometry):
+    def repair_district_geometry(geometry):
     if geometry is None or geometry.is_empty:
         return None
 
@@ -274,7 +274,7 @@ def repair_district_geometry(geometry):
 
     return MultiPolygon(polygons)
     
-def load_districts():
+    def load_districts():
     print("Loading DOSM district boundaries...")
 
     response = requests.get(
@@ -283,7 +283,7 @@ def load_districts():
     )
     response.raise_for_status()
 
-district_data = response.json()
+    district_data = response.json()
 
     districts = gpd.GeoDataFrame.from_features(
         district_data["features"],
