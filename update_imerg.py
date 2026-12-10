@@ -11,7 +11,7 @@ from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urljoin, unquote
 from html.parser import HTMLParser
-from shapely.geometry import box
+from shapely.geometry import box, Polygon, MultiPolygon, GeometryCollection
 from shapely import make_valid
 
 
@@ -239,7 +239,41 @@ def download_files(selected):
 # ============================================================
 # LOAD AND REPAIR MALAYSIA DISTRICT BOUNDARIES
 # ============================================================
+def extract_polygons(geometry):
+    if geometry is None or geometry.is_empty:
+        return []
 
+    if isinstance(geometry, Polygon):
+        return [geometry]
+
+    if isinstance(geometry, MultiPolygon):
+        return list(geometry.geoms)
+
+    if isinstance(geometry, GeometryCollection):
+        polygons = []
+
+        for part in geometry.geoms:
+            polygons.extend(extract_polygons(part))
+
+        return polygons
+
+    return []
+
+def repair_district_geometry(geometry):
+    if geometry is None or geometry.is_empty:
+        return None
+
+    repaired = make_valid(geometry)
+    polygons = extract_polygons(repaired)
+
+    if not polygons:
+        return None
+
+    if len(polygons) == 1:
+        return polygons[0]
+
+    return MultiPolygon(polygons)
+    
 def load_districts():
     print("Loading DOSM district boundaries...")
 
@@ -260,13 +294,9 @@ def load_districts():
         ["state", "district", "geometry"]
     ].copy()
 
-    districts["geometry"] = districts.geometry.apply(
-        lambda geometry: (
-            make_valid(geometry)
-            if geometry is not None and not geometry.is_valid
-            else geometry
-        )
-    )
+districts["geometry"] = districts.geometry.apply(
+    repair_district_geometry
+)
 
     districts = districts[
         districts.geometry.notna() &
