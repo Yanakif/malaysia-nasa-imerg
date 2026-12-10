@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "17 */3 * * *"
 
+concurrency:
+  group: nasa-imerg-update
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
