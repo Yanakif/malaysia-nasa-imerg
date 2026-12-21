@@ -1,0 +1,93 @@
+name: NASA IMERG Persistent Shadow Test
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Seed exact production window first, then advance in a separate run."
+        required: true
+        type: choice
+        default: seed
+        options:
+          - seed
+          - advance
+
+concurrency:
+  group: nasa-imerg-update
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  persistent-shadow:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repository (read-only)
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check files and protect production
+        run: |
+          test -f update_imerg.py
+          test -f imerg_interval_core.py
+          test -f update_imerg_shadow.py
+          test -f imerg_persistent_shadow.py
+          test ! -e IMERG_Interval_Cache_Shadow.json
+          test ! -e IMERG_District_Rainfall_Shadow.json
+          sha256sum "IMERG_Latest_District_Warnings (1).json" > "$RUNNER_TEMP/nasa-production.sha256"
+
+      - name: Restore previous validated shadow cache
+        id: restore
+        uses: actions/cache/restore@v4
+        with:
+          path: IMERG_Interval_Cache_Shadow.json
+          key: nasa-imerg-shadow-validated-v1-main-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            nasa-imerg-shadow-validated-v1-main-
+
+      - name: Check cache mode before NASA access
+        env:
+          SHADOW_MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$SHADOW_MODE" = seed ]; then
+            test ! -e IMERG_Interval_Cache_Shadow.json
+          elif [ "$SHADOW_MODE" = advance ]; then
+            test -s IMERG_Interval_Cache_Shadow.json
+          else
+            exit 1
+          fi
+
+      - name: Install existing NASA processing dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pandas requests h5py geopandas shapely pyproj
+
+      - name: Run validated persistent shadow capture
+        env:
+          SHADOW_MODE: ${{ inputs.mode }}
+          NASA_PPS_USERNAME: ${{ secrets.NASA_PPS_USERNAME }}
+          NASA_PPS_PASSWORD: ${{ secrets.NASA_PPS_PASSWORD }}
+        run: |
+          python imerg_persistent_shadow.py "$SHADOW_MODE"
+
+      - name: Confirm production files unchanged
+        if: always()
+        run: |
+          sha256sum --check "$RUNNER_TEMP/nasa-production.sha256"
+          test -z "$(git status --porcelain --untracked-files=no)"
+          echo "PRODUCTION_FILES_UNCHANGED"
+
+      - name: Store validated shadow cache for the next separate run
+        uses: actions/cache/save@v4
+        with:
+          path: IMERG_Interval_Cache_Shadow.json
+          key: nasa-imerg-shadow-validated-v1-main-${{ github.run_id }}-${{ github.run_attempt }}
