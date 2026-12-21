@@ -2,11 +2,8 @@ name: Update Malaysia NASA IMERG Rainfall
 
 on:
   workflow_dispatch:
-    inputs:
-      authorization:
-        description: "Explicit first live promotion authorization"
-        required: true
-        type: string
+  schedule:
+    - cron: "17,47 * * * *"
 
 concurrency:
   group: nasa-imerg-update
@@ -14,7 +11,7 @@ concurrency:
 
 jobs:
   incremental:
-    if: github.ref == 'refs/heads/main' && inputs.authorization == 'AUTHORIZE_NASA_INCREMENTAL_PROMOTION'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
@@ -39,18 +36,10 @@ jobs:
           git diff --cached --exit-code
           sha256sum "IMERG_Latest_District_Warnings (1).json" > "$RUNNER_TEMP/nasa-production.sha256"
 
-      - name: Restore the validated shadow cache only before first promotion
-        uses: actions/cache/restore@v4
-        if: ${{ hashFiles('IMERG_Interval_Cache_Live.json') == '' }}
-        with:
-          path: IMERG_Interval_Cache_Shadow.json
-          key: nasa-imerg-shadow-validated-v1-main-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: |
-            nasa-imerg-shadow-validated-v1-main-
 
       - name: Check validated cache availability
         run: |
-          test -s IMERG_Interval_Cache_Live.json || test -s IMERG_Interval_Cache_Shadow.json
+          test -s IMERG_Interval_Cache_Live.json
 
       - name: Set up Python
         uses: actions/setup-python@v5
