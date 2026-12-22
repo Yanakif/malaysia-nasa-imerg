@@ -16,6 +16,8 @@ jobs:
     timeout-minutes: 60
     permissions:
       contents: write
+    env:
+      NASA_GRID_CAPTURE_MODE: ${{ vars.NASA_GRID_CAPTURE_MODE }}
     steps:
       - name: Checkout latest main under shared concurrency
         uses: actions/checkout@v4
@@ -55,7 +57,12 @@ jobs:
         env:
           NASA_PPS_USERNAME: ${{ secrets.NASA_PPS_USERNAME }}
           NASA_PPS_PASSWORD: ${{ secrets.NASA_PPS_PASSWORD }}
-        run: python imerg_incremental_live.py apply
+        run: |
+          if [ "$NASA_GRID_CAPTURE_MODE" = "LIVE_CAPTURE" ]; then
+            python -B -m grid_capture_live.run apply
+          else
+            python imerg_incremental_live.py apply
+          fi
       - name: Commit consistent rainfall and interval cache
         run: |
           set -euo pipefail
@@ -64,14 +71,24 @@ jobs:
           test -s "$production"
           test -s "$cache"
           git add -- "$production" "$cache"
+          if [ "$NASA_GRID_CAPTURE_MODE" = "LIVE_CAPTURE" ]; then
+            grid="IMERG_Native_Grid_Capture_Live.json"
+            if [ -f "$grid" ]; then
+              git add -- "$grid"
+            fi
+            python -B -m grid_capture_live.verify_commit enabled
+          else
+            if ! git diff --cached --quiet; then
+              expected="$(printf '%s\n' "$production" "$cache" | sort)"
+              actual="$(git diff --cached --name-only | sort)"
+              test "$actual" = "$expected"
+            fi
+          fi
           if git diff --cached --quiet; then
             test -z "$(git status --porcelain --untracked-files=no)"
             echo NASA_INCREMENTAL_NO_COMMIT_NEEDED
             exit 0
           fi
-          expected="$(printf '%s\n' "$production" "$cache" | sort)"
-          actual="$(git diff --cached --name-only | sort)"
-          test "$actual" = "$expected"
           git diff --exit-code
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
