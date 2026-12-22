@@ -1,0 +1,51 @@
+name: NASA Grid Read-Only Verification (Stage 6C)
+
+on:
+  workflow_dispatch:
+    inputs:
+      authorization:
+        description: "Type VERIFY_NASA_GRID_READ_ONLY"
+        required: true
+        type: string
+
+# Independent concurrency: this read-only test does not cancel or queue
+# the production NASA update workflow, and does not pull NASA source data.
+concurrency:
+  group: nasa-grid-readonly-verification
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && inputs.authorization == 'VERIFY_NASA_GRID_READ_ONLY'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout reviewed sources and current district cache
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install test-only dependencies
+        run: python -m pip install numpy pandas h5py
+
+      - name: Run read-only hosted grid verification
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: python -B grid_verification/verify_hosted.py
+
+      - name: Confirm repository working tree untouched
+        if: always()
+        run: |
+          git diff --exit-code
+          git diff --cached --exit-code
+          test -z "$(git status --porcelain)"
+          echo NASA_GRID_READONLY_REPOSITORY_UNCHANGED
