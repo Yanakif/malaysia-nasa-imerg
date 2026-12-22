@@ -1,0 +1,8 @@
+{
+  "update_imerg.py": "69937d00a3219438f7f2c2f65dadcc5e6120f77685889f42bff80f02a1e21193",
+  "update_imerg_shadow.py": "035e6524f8430b96024896b57ee460e0ff5452b95a661d45356807cf11bf50dd",
+  "imerg_interval_core.py": "d7bbfb4aaa4e165b24e3c80bcbe1c4c6af0923bdc4eda6fe3c18fab9529c620c",
+  "imerg_incremental_live.py": "fa2c60334ae79030f5d75eaa6497f16ae304e435474cc39a2020fa07625f2d09",
+  "imerg_persistent_shadow.py": "47d9dab151b8e5c2507e5b970fd505ea70707275240582ee20a9bf6d17747289",
+  ".github/workflows/update-imerg.yml": "43eeb834a5269cec6308d4767345a93f74b1b62f1a268a4794558414b8473b21"
+}
