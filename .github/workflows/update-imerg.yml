@@ -2,6 +2,12 @@ name: Update Malaysia NASA IMERG Rainfall
 
 on:
   workflow_dispatch:
+    inputs:
+      recovery_authorization:
+        description: 'Recovery only: type RECOVER_NASA_IMERG_V1'
+        required: false
+        type: string
+        default: ''
   schedule:
     - cron: "17,47 * * * *"
 
@@ -11,13 +17,15 @@ concurrency:
 
 jobs:
   incremental:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (vars.NASA_IMERG_RECOVERY_MODE == '' || (vars.NASA_IMERG_RECOVERY_MODE == 'RECOVERY_V1' && github.event_name == 'workflow_dispatch' && inputs.recovery_authorization == 'RECOVER_NASA_IMERG_V1'))
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
       contents: write
     env:
       NASA_GRID_CAPTURE_MODE: ${{ vars.NASA_GRID_CAPTURE_MODE }}
+      NASA_IMERG_RECOVERY_MODE: ${{ vars.NASA_IMERG_RECOVERY_MODE }}
+      NASA_IMERG_RECOVERY_AUTHORIZATION: ${{ inputs.recovery_authorization }}
     steps:
       - name: Checkout latest main under shared concurrency
         uses: actions/checkout@v4
@@ -34,6 +42,9 @@ jobs:
           test -f imerg_incremental_live.py
           test -f "IMERG_Latest_District_Warnings (1).json"
           test ! -e IMERG_Interval_Cache_Shadow.json
+          if [ -z "$NASA_IMERG_RECOVERY_MODE" ]; then
+            test ! -e IMERG_Recovery_Checkpoint_V1.json
+          fi
           git diff --exit-code
           git diff --cached --exit-code
           sha256sum "IMERG_Latest_District_Warnings (1).json" > "$RUNNER_TEMP/nasa-production.sha256"
@@ -58,12 +69,40 @@ jobs:
           NASA_PPS_USERNAME: ${{ secrets.NASA_PPS_USERNAME }}
           NASA_PPS_PASSWORD: ${{ secrets.NASA_PPS_PASSWORD }}
         run: |
-          if [ "$NASA_GRID_CAPTURE_MODE" = "LIVE_CAPTURE" ]; then
+          if [ "$NASA_IMERG_RECOVERY_MODE" = "RECOVERY_V1" ]; then
+            python -B -m nasa_recovery.run apply
+          elif [ "$NASA_GRID_CAPTURE_MODE" = "LIVE_CAPTURE" ]; then
             python -B -m grid_capture_live.run apply
           else
             python imerg_incremental_live.py apply
           fi
+      - name: Commit verified recovery checkpoint or fresh paired rainfall
+        if: vars.NASA_IMERG_RECOVERY_MODE == 'RECOVERY_V1'
+        run: |
+          set -euo pipefail
+          production="IMERG_Latest_District_Warnings (1).json"
+          cache="IMERG_Interval_Cache_Live.json"
+          checkpoint="IMERG_Recovery_Checkpoint_V1.json"
+          grid="IMERG_Native_Grid_Capture_Live.json"
+          if [ -f "$checkpoint" ]; then
+            git add -- "$checkpoint"
+          else
+            git add -- "$production" "$cache"
+            git add -u -- "$checkpoint"
+            if [ -f "$grid" ]; then
+              git add -- "$grid"
+            fi
+          fi
+          python -B -m nasa_recovery.verify_commit
+          git diff --exit-code
+          test -z "$(git ls-files --others --exclude-standard)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Advance verified NASA IMERG recovery evidence"
+          git push origin HEAD:main
+          echo NASA_RECOVERY_VERIFIED_COMMIT_PUSHED
       - name: Commit consistent rainfall and interval cache
+        if: vars.NASA_IMERG_RECOVERY_MODE == ''
         run: |
           set -euo pipefail
           production="IMERG_Latest_District_Warnings (1).json"
